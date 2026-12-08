@@ -13,6 +13,7 @@ PARTS = [
     "and twice as concentrated.",
 ]
 LINE = "".join(PARTS)
+assert 1 <= len(LINE) <= 180, "entry line must be 1-180 characters"
 
 # The harness sets MAKEFUN_OUTPUT_DIR; default to /output when unset so
 # the program also runs unchanged from a plain local checkout.
